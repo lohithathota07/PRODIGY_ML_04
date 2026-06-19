@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Hand Gesture Recognition using CNN
 
 Overview
@@ -56,3 +57,6 @@ Future Improvements
 - Real-time gesture recognition using a webcam
 - Training on the complete dataset
 - Model optimization for deployment
+=======
+# PRODIGY_ML_04
+>>>>>>> 8261cb4c6ee808c5f9414482dbcf679f79d12d4a
